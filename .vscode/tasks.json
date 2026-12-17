@@ -1,0 +1,93 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Tomcat: Start on 8080",
+      "type": "process",
+      "command": "${workspaceFolder}/run.sh",
+      "args": [
+        "start",
+        "8080"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Tomcat: Start on 8081",
+      "type": "process",
+      "command": "${workspaceFolder}/run.sh",
+      "args": [
+        "start",
+        "8081"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Tomcat: Stop",
+      "type": "process",
+      "command": "${workspaceFolder}/run.sh",
+      "args": [
+        "stop"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Maven: Version",
+      "type": "process",
+      "command": "${workspaceFolder}/run.sh",
+      "args": [
+        "version"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Maven: Lab 02 clean install",
+      "type": "process",
+      "command": "${workspaceFolder}/run.sh",
+      "args": [
+        "build",
+        "02"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    }
+  ]
+}

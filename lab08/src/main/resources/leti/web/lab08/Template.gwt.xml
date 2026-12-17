@@ -1,0 +1,5 @@
+<module rename-to="template">
+  <inherits name="com.google.gwt.user.User"/>
+  <source path="client"/>
+  <entry-point class="leti.web.lab08.client.TemplateEntryPoint"/>
+</module>

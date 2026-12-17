@@ -1,0 +1,16 @@
+body { font: 19px/1.5 system-ui, sans-serif; color: #192331; background: #f4f6f8; }
+main { max-width: 820px; margin: 42px auto; padding: 28px 36px;
+       box-sizing: border-box; background: white; border: 1px solid #ccd3dc; }
+h1 { font-size: 30px; margin: 0 0 14px; line-height: 1.2; }
+form { display: grid; max-width: 400px; gap: 12px; }
+label { display: grid; gap: 4px; }
+input, select, button { font: inherit; padding: 6px 10px; }
+button { justify-self: start; }
+a { color: #174c83; }
+nav { margin-bottom: 18px; }
+#result { font-weight: 600; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 20px; }
+dd { margin: 0; }
+.blue { background: #d8eafa; }
+.green { background: #d4eddc; }
+.peach { background: #fbe0d0; }

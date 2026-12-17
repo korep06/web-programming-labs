@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Расчет стоимости поездки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+    <h1>Стоимость поездки на такси</h1>
+    <p>Укажите расстояние от 0,1 до 500 км и время от 0 до 180 минут.</p>
+    <form method="get" action="quote">
+    <label>Расстояние, км <input name="distance" inputmode="decimal" required></label>
+    <label>Время, мин <input name="minutes" inputmode="numeric" required></label>
+        <button type="submit">Рассчитать</button>
+    </form>
+</main>
+</body>
+</html>
